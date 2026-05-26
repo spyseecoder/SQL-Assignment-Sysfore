@@ -329,9 +329,7 @@ exec usp_GetStudentCourseDetails
 --2
 ;
 
- --stop database college and drop database college1;
- ALTER DATABASE college1 SET SINGLE_USER WITH ROLLBACK IMMEDIATE;
-DROP DATABASE college1;
+
 use college;
 
 select * from tbl_student;
